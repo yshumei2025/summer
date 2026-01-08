@@ -1,0 +1,5 @@
+{
+  "name": "VisionPDF to PPTX",
+  "description": "An advanced PDF to PowerPoint converter that uses Gemini Vision AI to intelligently recognize layout, text, and formulas, creating editable overlays on top of high-fidelity page captures.",
+  "requestFramePermissions": []
+}
